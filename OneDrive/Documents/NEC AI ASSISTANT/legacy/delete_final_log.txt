@@ -1,0 +1,28 @@
+[2026-12-17 03:12:30] === SUPPRESSION FINAUX - DÉBUT 12/17/2026 03:12:30 ===
+[2026-12-17 03:12:30] >>> VÉRIFICATION : TSO.v4.2.5 FM26 - WIN
+[2026-12-17 03:12:30]     Source : C:\Users\cedri\Downloads\TSO.v4.2.5 FM26 - WIN
+[2026-12-17 03:12:30]     Cible  : D:\Jeux\FM26\TSO.v4.2.5_FM26_WIN
+[2026-12-17 03:12:30]     ✅ DOSSIERS VIDES CONFIRMÉS
+[2026-12-17 03:12:30]     🗑️  SUPPRESSION...
+[2026-12-17 03:12:30]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\TSO.v4.2.5 FM26 - WIN (0 MB)
+[2026-12-17 03:12:30] >>> VÉRIFICATION : FM26 Transfers Final Pack.zip
+[2026-12-17 03:12:30]     Source : C:\Users\cedri\Downloads\FM26 Transfers & Data Update Final Pack (TheNotoriousPr0 & FMTU).zip
+[2026-12-17 03:12:30]     Cible  : D:\Jeux\FM26\FM26_Transfers_Final_Pack.zip
+[2026-12-17 03:12:31]     ✅ SHA256 TOUS OK (1 fichiers)
+[2026-12-17 03:12:31]     🗑️  SUPPRESSION...
+[2026-12-17 03:12:31]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\FM26 Transfers & Data Update Final Pack (TheNotoriousPr0 & FMTU).zip (1.78 MB)
+[2026-12-17 03:12:31] >>> VÉRIFICATION : FM26NEW.zip
+[2026-12-17 03:12:31]     Source : C:\Users\cedri\Downloads\FM26NEW.zip
+[2026-12-17 03:12:31]     Cible  : D:\Jeux\FM26\FM26NEW.zip
+[2026-12-17 03:12:33]     ✅ SHA256 TOUS OK (1 fichiers)
+[2026-12-17 03:12:33]     🗑️  SUPPRESSION...
+[2026-12-17 03:12:33]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\FM26NEW.zip (10.33 MB)
+[2026-12-17 03:12:33] 
+[2026-12-17 03:12:33] === RÉSUMÉ ===
+[2026-12-17 03:12:33] ✅ TSO.v4.2.5 FM26 - WIN : DELETED 0 MB
+[2026-12-17 03:12:33] ✅ FM26 Transfers Final Pack.zip : DELETED 1.78 MB
+[2026-12-17 03:12:33] ✅ FM26NEW.zip : DELETED 10.33 MB
+[2026-12-17 03:12:33] 
+[2026-12-17 03:12:33] Total supprimés : 3 / 3
+[2026-12-17 03:12:33] Espace libéré   : 12.11 MB (0.01 GB)
+[2026-12-17 03:12:33] === FIN 12/17/2026 03:12:33 ===

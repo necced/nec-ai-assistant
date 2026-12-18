@@ -1,0 +1,21 @@
+[2026-12-17 01:37:41] === PHASE A - NETTOYAGE TEMP - DÉBUT 12/17/2026 01:37:41 ===
+[2026-12-17 01:37:42] === NETTOYAGE : C:\Temp (C:\Temp) ===
+[2026-12-17 01:38:13]   Total : 29063 fichiers, 17383.4 Mo
+[2026-12-17 01:46:34]   ✅ Supprimés : 28999 fichiers (17382.78 Mo)
+[2026-12-17 01:46:34]   🔒 Verrouillés (ignorés) : 64
+[2026-12-17 01:46:34]   ❌ Erreurs : 0
+[2026-12-17 01:46:34] === NETTOYAGE : %TEMP% (C:\Users\cedri\AppData\Local\Temp) ===
+[2026-12-17 01:46:46]   Total : 2520 fichiers, 321.32 Mo
+[2026-12-17 01:47:15]   ✅ Supprimés : 2495 fichiers (308.72 Mo)
+[2026-12-17 01:47:15]   🔒 Verrouillés (ignorés) : 25
+[2026-12-17 01:47:15]   ❌ Erreurs : 0
+[2026-12-17 01:47:15] === NETTOYAGE : C:\Windows\Temp (C:\Windows\Temp) ===
+[2026-12-17 01:47:15]   Total : 0 fichiers, 0 Mo
+[2026-12-17 01:47:15]   Rien à nettoyer
+[2026-12-17 01:47:15] 
+[2026-12-17 01:47:15] === RÉSUMÉ PHASE A ===
+[2026-12-17 01:47:15] User_Temp : 2495 supprimés, 308.72 Mo libérés, 25 verrouillés, 0 erreurs
+[2026-12-17 01:47:15] C_Temp : 28999 supprimés, 17382.78 Mo libérés, 64 verrouillés, 0 erreurs
+[2026-12-17 01:47:15] Windows_Temp : 0 supprimés, 0 Mo libérés, 0 verrouillés, 0 erreurs
+[2026-12-17 01:47:15] TOTAL : 31494 fichiers supprimés, 17691.5 Mo libérés, 89 verrouillés, 0 erreurs
+[2026-12-17 01:47:15] === PHASE A TERMINÉE 12/17/2026 01:47:15 ===

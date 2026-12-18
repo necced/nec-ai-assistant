@@ -1,0 +1,68 @@
+﻿=== PHASE B - DÉBUT 12/17/2026 01:09:51 ===
+[2026-12-17 01:09:51] >>> COPIE : ISO Pro Cycling Manager 2024
+[2026-12-17 01:09:52]     Source : C:\Users\cedri\Downloads\Pro.Cycling.Manager.2024-SKIDROW
+[2026-12-17 01:09:52]     Cible  : D:\Jeux\Installateurs\Pro.Cycling.Manager.2024-SKIDROW
+[2026-12-17 01:09:52]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:13:44]     ✅ Copie terminée
+[2026-12-17 01:13:46]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:13:46]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:20:16]     ✅ SHA256 OK : sr-procyclingmanager2024.iso
+[2026-12-17 01:20:16] >>> COPIE : ISO Sage 100
+[2026-12-17 01:20:16]     Source : C:\Users\cedri\Downloads\07_Fichiers-Techniques\ISO\sage100-8.01.iso
+[2026-12-17 01:20:16]     Cible  : D:\Archives\Techniques\sage100-8.01.iso
+[2026-12-17 01:20:16]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:20:27]     ✅ Copie terminée
+[2026-12-17 01:20:27]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:20:27]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:20:28] >>> COPIE : Vidéo : The.Odyssey.2026.Multi.Vfq.BDRIP.mp4
+[2026-12-17 01:20:28]     Source : C:\Users\cedri\Downloads\The.Odyssey.2026.Multi.Vfq.BDRIP.mp4
+[2026-12-17 01:20:28]     Cible  : D:\Vidéo\Films_Series\The.Odyssey.2026.Multi.Vfq.BDRIP.mp4
+[2026-12-17 01:21:07]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:21:21]     ✅ Copie terminée
+[2026-12-17 01:21:21]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:21:21]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:21:21] >>> COPIE : Vidéo : How.To.Rob.A.Bank.2026.Proper.Multi.Vf2.WEBRIP.mp4
+[2026-12-17 01:21:21]     Source : C:\Users\cedri\Downloads\How.To.Rob.A.Bank.2026.Proper.Multi.Vf2.WEBRIP.mp4
+[2026-12-17 01:21:21]     Cible  : D:\Vidéo\Films_Series\How.To.Rob.A.Bank.2026.Proper.Multi.Vf2.WEBRIP.mp4
+[2026-12-17 01:21:35]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:22:20]     ✅ Copie terminée
+[2026-12-17 01:22:20]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:22:20]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:22:20] >>> COPIE : Vidéo : Practical.Magic.2.2026.Multi.Vf2.WEBRIP.mp4
+[2026-12-17 01:22:20]     Source : C:\Users\cedri\Downloads\Practical.Magic.2.2026.Multi.Vf2.WEBRIP.mp4
+[2026-12-17 01:22:20]     Cible  : D:\Vidéo\Films_Series\Practical.Magic.2.2026.Multi.Vf2.WEBRIP.mp4
+[2026-12-17 01:22:38]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:23:02]     ✅ Copie terminée
+[2026-12-17 01:23:02]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:23:02]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:23:02] >>> COPIE : Vidéo : Tombe.Du.Ciel.2026.French.WEBRIP.mp4
+[2026-12-17 01:23:02]     Source : C:\Users\cedri\Downloads\Tombe.Du.Ciel.2026.French.WEBRIP.mp4
+[2026-12-17 01:23:02]     Cible  : D:\Vidéo\Films_Series\Tombe.Du.Ciel.2026.French.WEBRIP.mp4
+[2026-12-17 01:23:47]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:24:05]     ✅ Copie terminée
+[2026-12-17 01:24:05]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:24:05]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:24:05] >>> COPIE : Vidéo : Tony.2026.Multi.Ca.WEBRIP.mp4
+[2026-12-17 01:24:05]     Source : C:\Users\cedri\Downloads\Tony.2026.Multi.Ca.WEBRIP.mp4
+[2026-12-17 01:24:05]     Cible  : D:\Vidéo\Films_Series\Tony.2026.Multi.Ca.WEBRIP.mp4
+[2026-12-17 01:24:17]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:24:33]     ✅ Copie terminée
+[2026-12-17 01:24:33]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:24:33]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:24:33] >>> COPIE : Vidéo : Miss.Mermaid.2026.French.WEBRIP.mp4
+[2026-12-17 01:24:33]     Source : C:\Users\cedri\Downloads\Miss.Mermaid.2026.French.WEBRIP.mp4
+[2026-12-17 01:24:33]     Cible  : D:\Vidéo\Films_Series\Miss.Mermaid.2026.French.WEBRIP.mp4
+[2026-12-17 01:24:52]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:25:07]     ✅ Copie terminée
+[2026-12-17 01:25:07]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:25:07]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:25:08]     ⚠️  MANQUANT : La.Bataille.De.Gaulle.2026.FRENCH.WEBRip.x264.mp4
+[2026-12-17 01:25:08] >>> COPIE : Mod FM23 Sound Pack
+[2026-12-17 01:25:08]     Source : C:\Users\cedri\Downloads\FM23 Basic Sound Pack.rar
+[2026-12-17 01:25:08]     Cible  : D:\Jeux\Mods_Skins\FM23 Basic Sound Pack.rar
+[2026-12-17 01:25:21]     Source : 1 éléments, {0:N2} Go
+[2026-12-17 01:26:14]     ✅ Copie terminée
+[2026-12-17 01:26:14]     Cible  : 1 éléments, {0:N2} Go
+[2026-12-17 01:26:14]     ✅ VÉRIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:26:14] 
+=== PHASE B ÉTAPE 1 TERMINÉE 12/17/2026 01:26:14 ===

@@ -1,0 +1,10 @@
+[2026-12-17 03:10:20] === SUPPRESSION RESTANTS - DÉBUT 12/17/2026 03:10:20 ===
+[2026-12-17 03:10:20] >>> VÉRIFICATION : 07_Fichiers-Techniques
+[2026-12-17 03:10:20]     Source : C:\Users\cedri\Downloads\07_Fichiers-Techniques
+[2026-12-17 03:10:20]     Cible  : D:\Archives\Techniques
+[2026-12-17 03:11:20]     ✅ SHA256 TOUS OK (22 fichiers)
+[2026-12-17 03:11:20]     🗑️  SUPPRESSION...
+[2026-12-17 03:11:20]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\07_Fichiers-Techniques (2722.57 MB)
+[2026-12-17 03:11:20] >>> VÉRIFICATION : TSO.v4.2.5 FM26 - WIN
+[2026-12-17 03:11:20]     Source : C:\Users\cedri\Downloads\TSO.v4.2.5 FM26 - WIN
+[2026-12-17 03:11:20]     Cible  : D:\Jeux\FM26\TSO.v4.2.5_FM26_WIN

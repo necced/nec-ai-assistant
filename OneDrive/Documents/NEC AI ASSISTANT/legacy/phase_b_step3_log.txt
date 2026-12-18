@@ -1,0 +1,614 @@
+[2026-12-17 01:34:50] === PHASE B Ã‰TAPE 3 - DÃ‰BUT 12/17/2026 01:34:50 ===
+[2026-12-17 01:34:51] >>> COPIE DOSSIER : HP Downloads
+[2026-12-17 01:34:51]     Source : C:\Users\cedri\Downloads\HP Downloads
+[2026-12-17 01:34:51]     Cible  : D:\\Logiciels\HP_Drivers
+[2026-12-17 01:34:51]     Source : 25 Ã©lÃ©ments, 2.81 Go
+[2026-12-17 01:34:51]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:34:51
+   Source : C:\Users\cedri\Downloads\HP Downloads\
+     Dest : D:\Logiciels\HP_Drivers\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+	  Nouveau fichier		  696544	C:\Users\cedri\Downloads\HP Downloads\All Docks  Ethernet Driver Realtek - sp138373.exe
+	  Nouveau fichier		 864.0 m	C:\Users\cedri\Downloads\HP Downloads\AMD Video Drivers and Control Panel - sp142415.exe
+	  Nouveau fichier		 612.2 m	C:\Users\cedri\Downloads\HP Downloads\Conexant HD Audio Driver  Coffee Lake - sp140283.exe
+	  Nouveau fichier		  13.5 m	C:\Users\cedri\Downloads\HP Downloads\DisplayLink Graphic Driver - sp153200.exe
+	  Nouveau fichier		   8.9 m	C:\Users\cedri\Downloads\HP Downloads\HP Application Enabling Software Driver - sp152893.exe
+	  Nouveau fichier		 100.6 m	C:\Users\cedri\Downloads\HP Downloads\HP Elite USBC Docking Station Driver - sp91426.exe
+	  Nouveau fichier		  28.9 m	C:\Users\cedri\Downloads\HP Downloads\HP Firmware Pack Q83 Q77 - sp157751.exe
+	  Nouveau fichier		  56.0 m	C:\Users\cedri\Downloads\HP Downloads\HP Hotkey Support  UWP - sp154474.exe
+	  Nouveau fichier		  62.3 m	C:\Users\cedri\Downloads\HP Downloads\HP PC Hardware Diagnostics UEFI - sp141075.exe
+	  Nouveau fichier		  10.5 m	C:\Users\cedri\Downloads\HP Downloads\HP Thunderbolt Dock G2  Firmware - sp153722.exe
+	  Nouveau fichier		  28.0 m	C:\Users\cedri\Downloads\HP Downloads\HP Universal Camera Driver - sp153178.exe
+	  Nouveau fichier		 155.0 m	C:\Users\cedri\Downloads\HP Downloads\HP USB 30 Port Replicator and USB Travel Dock Driver - sp94816.exe
+	  Nouveau fichier		  19.0 m	C:\Users\cedri\Downloads\HP Downloads\HP USBC Dock G5  Audio Driver - sp158060.exe
+	  Nouveau fichier		  11.6 m	C:\Users\cedri\Downloads\HP Downloads\HP USBC Dock G5  Firmware - sp157961.exe
+	  Nouveau fichier		 110.1 m	C:\Users\cedri\Downloads\HP Downloads\HP USBC Universal Docking Station Driver - sp103558.exe
+	  Nouveau fichier		  11.4 m	C:\Users\cedri\Downloads\HP Downloads\HP USBCA Universal Dock G2  Firmware - sp157937.exe
+	  Nouveau fichier		  440656	C:\Users\cedri\Downloads\HP Downloads\HP Wireless Button Driver - sp142678.exe
+	  Nouveau fichier		   3.5 m	C:\Users\cedri\Downloads\HP Downloads\Intel Chipset Installation Utility and Driver - sp148947.exe
+	  Nouveau fichier		   4.3 m	C:\Users\cedri\Downloads\HP Downloads\Intel Dynamic Platform and Thermal Framework Driver - sp149507.exe
+	  Nouveau fichier		 281.1 m	C:\Users\cedri\Downloads\HP Downloads\Intel Management Engine Driver - sp151198.exe
+	  Nouveau fichier		   2.7 m	C:\Users\cedri\Downloads\HP Downloads\Intel Serial IO Driver - sp96954.exe
+	  Nouveau fichier		 447.3 m	C:\Users\cedri\Downloads\HP Downloads\Intel Video Driver and Control Panel - sp155151.exe
+	  Nouveau fichier		  18.1 m	C:\Users\cedri\Downloads\HP Downloads\Realtek USB Audio Driver for HP Thunderbolt Dock G2 - sp153590.exe
+	  Nouveau fichier		  15.2 m	C:\Users\cedri\Downloads\HP Downloads\Synaptics Mouse Driver - sp113461.exe
+	  Nouveau fichier		   6.7 m	C:\Users\cedri\Downloads\HP Downloads\Synaptics Validity Fingerprint Sensor Driver - sp96234.exe
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         1         1         1         0         0         0
+Fichiers :        25        25         0         0         0         0
+  Octets :   2.805 g   2.805 g         0         0         0         0
+   Heures:   0:05:47   0:00:49                       0:00:00   0:00:10
+
+
+   Débit :           60410427 Octets/sec.
+   Débit :             3456,712 Méga-octets/min.
+   Fin : jeudi 17 décembre 2026 01:35:51
+
+[2026-12-17 01:35:51]     âœ… Copie terminÃ©e - DurÃ©e: 60.5778079 s
+[2026-12-17 01:35:51]     Cible  : 25 Ã©lÃ©ments, 2.81 Go
+[2026-12-17 01:35:51]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:35:51]     SHA256 : 25 fichier(s) Ã  vÃ©rifier...
+[2026-12-17 01:35:51]     âœ… SHA256 TOUS OK (Ã©chantillon 25/25)
+[2026-12-17 01:35:51] >>> COPIE DOSSIER : 08_FM26
+[2026-12-17 01:35:52]     Source : C:\Users\cedri\Downloads\08_FM26
+[2026-12-17 01:35:52]     Cible  : D:\\Jeux\FM26\08_FM26
+[2026-12-17 01:35:52]     Source : 13 Ã©lÃ©ments, 0.29 Go
+[2026-12-17 01:35:52]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:35:52
+   Source : C:\Users\cedri\Downloads\08_FM26\
+     Dest : D:\Jeux\FM26\08_FM26\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+	  Nouveau fichier		  25.2 m	C:\Users\cedri\Downloads\08_FM26\FM26 - Faster Game Startup.zip
+	  Nouveau fichier		   48017	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\aidialogue_fm26_v1.5_374774.zip
+	  Nouveau fichier		  10.3 m	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\fm26 activation.zip
+	  Nouveau fichier		 221.6 m	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\FM26-Commentary-Mod-0.75-Full-public.zip
+	  Nouveau fichier		    5081	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\fm26-essential-views.zip
+	  Nouveau fichier		   95022	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\fm26-real-names-fix-v261023.zip
+	  Nouveau fichier		  25.3 m	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\FM26.3 Broadcast Cam & Dynamic Cam Zoomed Out.rar
+	  Nouveau fichier		  10.3 m	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\FM26.zip
+	  Nouveau fichier		   38984	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\FM26KnapSPs.zip
+	  Nouveau fichier		   10233	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\fm26ultrawidefix_fmscout_377168.zip
+	  Nouveau fichier		   23950	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\FM26_PlayerAttributesVisualizer - V4.4.rar
+	  Nouveau fichier		    4798	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\mike's best training schedules fm26.zip
+	  Nouveau fichier		   2.1 m	C:\Users\cedri\Downloads\08_FM26\Archives-Mods\skogr Custom Match Engine fm26.zip
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         4         4         1         0         0         0
+Fichiers :        13        13         0         0         0         0
+  Octets :  295.27 m  295.27 m         0         0         0         0
+   Heures:   0:00:25   0:00:05                       0:00:00   0:00:02
+
+
+   Débit :           58661664 Octets/sec.
+   Débit :             3356,647 Méga-octets/min.
+   Fin : jeudi 17 décembre 2026 01:35:59
+
+[2026-12-17 01:35:59]     âœ… Copie terminÃ©e - DurÃ©e: 7.5403444 s
+[2026-12-17 01:35:59]     Cible  : 13 Ã©lÃ©ments, 0.29 Go
+[2026-12-17 01:35:59]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:35:59]     SHA256 : 13 fichier(s) Ã  vÃ©rifier...
+[2026-12-17 01:35:59]     âœ… SHA256 TOUS OK (Ã©chantillon 13/13)
+[2026-12-17 01:35:59] >>> COPIE DOSSIER : FM26_BepInEx_Compare
+[2026-12-17 01:35:59]     Source : C:\Users\cedri\Downloads\FM26_BepInEx_Compare
+[2026-12-17 01:35:59]     Cible  : D:\\Jeux\FM26\FM26_BepInEx_Compare
+[2026-12-17 01:35:59]     Source : 224 Ã©lÃ©ments, 0.07 Go
+[2026-12-17 01:35:59]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:35:59
+   Source : C:\Users\cedri\Downloads\FM26_BepInEx_Compare\
+     Dest : D:\Jeux\FM26\FM26_BepInEx_Compare\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+	  Nouveau fichier		      49	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\.version
+	  Nouveau fichier		  264192	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\0Harmony.dll
+	  Nouveau fichier		   67584	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\AsmResolver.dll
+	  Nouveau fichier		  524288	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\AsmResolver.DotNet.dll
+	  Nouveau fichier		  380416	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\AsmResolver.PE.dll
+	  Nouveau fichier		   39424	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\AsmResolver.PE.File.dll
+	  Nouveau fichier		   28160	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\AssetRipper.CIL.dll
+	  Nouveau fichier		   28672	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\AssetRipper.Primitives.dll
+	  Nouveau fichier		  135168	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Core.dll
+	  Nouveau fichier		   90254	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Core.xml
+	  Nouveau fichier		   52736	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Preloader.Core.dll
+	  Nouveau fichier		   16386	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Preloader.Core.xml
+	  Nouveau fichier		   13824	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Unity.Common.dll
+	  Nouveau fichier		    1196	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Unity.Common.xml
+	  Nouveau fichier		   79360	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Unity.IL2CPP.dll
+	  Nouveau fichier		     456	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Unity.IL2CPP.dll.config
+	  Nouveau fichier		    1846	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\BepInEx.Unity.IL2CPP.xml
+	  Nouveau fichier		  304768	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\clretwrc.dll
+	  Nouveau fichier		   1.3 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\clrjit.dll
+	  Nouveau fichier		   4.8 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\coreclr.dll
+	  Nouveau fichier		  355328	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Cpp2IL.Core.dll
+	  Nouveau fichier		  140416	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\dbgshim.dll
+	  Nouveau fichier		  138240	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Disarm.dll
+	  Nouveau fichier		  205312	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\dobby.dll
+	  Nouveau fichier		  295936	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Gee.External.Capstone.dll
+	  Nouveau fichier		  392320	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\hostpolicy.dll
+	  Nouveau fichier		   1.8 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Iced.dll
+	  Nouveau fichier		   41472	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Il2CppInterop.Common.dll
+	  Nouveau fichier		  219136	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Il2CppInterop.Generator.dll
+	  Nouveau fichier		   25600	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Il2CppInterop.HarmonySupport.dll
+	  Nouveau fichier		  289792	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Il2CppInterop.Runtime.dll
+	  Nouveau fichier		  284672	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\LibCpp2IL.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Bcl.AsyncInterfaces.dll
+	  Nouveau fichier		 1045120	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.CSharp.dll
+	  Nouveau fichier		   1.7 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.DiaSymReader.Native.amd64.dll
+	  Nouveau fichier		   43632	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+	  Nouveau fichier		   81536	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Extensions.DependencyInjection.dll
+	  Nouveau fichier		   62064	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Extensions.Logging.Abstractions.dll
+	  Nouveau fichier		   44656	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Extensions.Logging.dll
+	  Nouveau fichier		   59008	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Extensions.Options.dll
+	  Nouveau fichier		   40048	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Extensions.Primitives.dll
+	  Nouveau fichier		   32783	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.NETCore.App.deps.json
+	  Nouveau fichier		     159	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.NETCore.App.runtimeconfig.json
+	  Nouveau fichier		   1.1 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.VisualBasic.Core.dll
+	  Nouveau fichier		   18048	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.VisualBasic.dll
+	  Nouveau fichier		   26240	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Win32.Primitives.dll
+	  Nouveau fichier		   87680	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Microsoft.Win32.Registry.dll
+	  Nouveau fichier		  356864	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Mono.Cecil.dll
+	  Nouveau fichier		   39424	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Mono.Cecil.Mdb.dll
+	  Nouveau fichier		   89600	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Mono.Cecil.Pdb.dll
+	  Nouveau fichier		   24576	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\Mono.Cecil.Rocks.dll
+	  Nouveau fichier		   29184	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\MonoMod.Backports.dll
+	  Nouveau fichier		    4096	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\MonoMod.ILHelpers.dll
+	  Nouveau fichier		  112640	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\MonoMod.RuntimeDetour.dll
+	  Nouveau fichier		  193024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\MonoMod.Utils.dll
+	  Nouveau fichier		   1.2 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\mscordaccore.dll
+	  Nouveau fichier		   1.2 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\mscordaccore_amd64_amd64_6.0.722.32202.dll
+	  Nouveau fichier		   1.2 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\mscordbi.dll
+	  Nouveau fichier		   58496	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\mscorlib.dll
+	  Nouveau fichier		  147072	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\mscorrc.dll
+	  Nouveau fichier		  499584	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\msquic.dll
+	  Nouveau fichier		  101504	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\netstandard.dll
+	  Nouveau fichier		   34816	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\SemanticVersioning.dll
+	  Nouveau fichier		   28160	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\StableNameDotNet.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.AppContext.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Buffers.dll
+	  Nouveau fichier		  246912	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Collections.Concurrent.dll
+	  Nouveau fichier		  264832	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Collections.dll
+	  Nouveau fichier		  666240	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Collections.Immutable.dll
+	  Nouveau fichier		  100992	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Collections.NonGeneric.dll
+	  Nouveau fichier		   95360	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Collections.Specialized.dll
+	  Nouveau fichier		  187008	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ComponentModel.Annotations.dll
+	  Nouveau fichier		   17544	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ComponentModel.DataAnnotations.dll
+	  Nouveau fichier		   18584	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ComponentModel.dll
+	  Nouveau fichier		   38528	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ComponentModel.EventBasedAsync.dll
+	  Nouveau fichier		   75392	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ComponentModel.Primitives.dll
+	  Nouveau fichier		  744576	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ComponentModel.TypeConverter.dll
+	  Nouveau fichier		   19584	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Configuration.dll
+	  Nouveau fichier		  156824	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Console.dll
+	  Nouveau fichier		   24192	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Core.dll
+	  Nouveau fichier		   2.8 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Data.Common.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Data.DataSetExtensions.dll
+	  Nouveau fichier		   25752	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Data.dll
+	  Nouveau fichier		   16024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.Contracts.dll
+	  Nouveau fichier		   16024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.Debug.dll
+	  Nouveau fichier		  380568	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.DiagnosticSource.dll
+	  Nouveau fichier		   35456	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.FileVersionInfo.dll
+	  Nouveau fichier		  290432	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.Process.dll
+	  Nouveau fichier		   36480	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.StackTrace.dll
+	  Nouveau fichier		   60544	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.TextWriterTraceListener.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.Tools.dll
+	  Nouveau fichier		  133248	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.TraceSource.dll
+	  Nouveau fichier		   16512	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Diagnostics.Tracing.dll
+	  Nouveau fichier		   50840	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.dll
+	  Nouveau fichier		   21120	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Drawing.dll
+	  Nouveau fichier		  130176	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Drawing.Primitives.dll
+	  Nouveau fichier		   16536	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Dynamic.Runtime.dll
+	  Nouveau fichier		  197248	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Formats.Asn1.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Globalization.Calendars.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Globalization.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Globalization.Extensions.dll
+	  Nouveau fichier		   72856	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.Compression.Brotli.dll
+	  Nouveau fichier		  266880	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.Compression.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.Compression.FileSystem.dll
+	  Nouveau fichier		  822936	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.Compression.Native.dll
+	  Nouveau fichier		   39576	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.Compression.ZipFile.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.dll
+	  Nouveau fichier		   93848	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.FileSystem.AccessControl.dll
+	  Nouveau fichier		   24192	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.FileSystem.dll
+	  Nouveau fichier		   42648	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.FileSystem.DriveInfo.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.FileSystem.Primitives.dll
+	  Nouveau fichier		   72344	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.FileSystem.Watcher.dll
+	  Nouveau fichier		   83608	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.IsolatedStorage.dll
+	  Nouveau fichier		   69272	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.MemoryMappedFiles.dll
+	  Nouveau fichier		   16512	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.Pipes.AccessControl.dll
+	  Nouveau fichier		  136344	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.Pipes.dll
+	  Nouveau fichier		   15512	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.IO.UnmanagedMemoryStream.dll
+	  Nouveau fichier		  537752	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Linq.dll
+	  Nouveau fichier		   3.6 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Linq.Expressions.dll
+	  Nouveau fichier		  849048	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Linq.Parallel.dll
+	  Nouveau fichier		  228504	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Linq.Queryable.dll
+	  Nouveau fichier		  173720	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Memory.dll
+	  Nouveau fichier		   18048	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.dll
+	  Nouveau fichier		   1.7 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Http.dll
+	  Nouveau fichier		   82072	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Http.Json.dll
+	  Nouveau fichier		  639128	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.HttpListener.dll
+	  Nouveau fichier		  551576	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Mail.dll
+	  Nouveau fichier		  101016	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.NameResolution.dll
+	  Nouveau fichier		  150680	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.NetworkInformation.dll
+	  Nouveau fichier		   79000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Ping.dll
+	  Nouveau fichier		  214168	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Primitives.dll
+	  Nouveau fichier		  291992	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Quic.dll
+	  Nouveau fichier		  348808	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Requests.dll
+	  Nouveau fichier		  682136	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Security.dll
+	  Nouveau fichier		   37000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.ServicePoint.dll
+	  Nouveau fichier		  506520	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.Sockets.dll
+	  Nouveau fichier		  166552	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.WebClient.dll
+	  Nouveau fichier		   60568	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.WebHeaderCollection.dll
+	  Nouveau fichier		   31896	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.WebProxy.dll
+	  Nouveau fichier		   75928	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.WebSockets.Client.dll
+	  Nouveau fichier		  181400	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Net.WebSockets.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Numerics.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Numerics.Vectors.dll
+	  Nouveau fichier		   90776	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ObjectModel.dll
+	  Nouveau fichier		  10.1 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Private.CoreLib.dll
+	  Nouveau fichier		   1.9 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Private.DataContractSerialization.dll
+	  Nouveau fichier		  252568	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Private.Uri.dll
+	  Nouveau fichier		   8.1 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Private.Xml.dll
+	  Nouveau fichier		  405144	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Private.Xml.Linq.dll
+	  Nouveau fichier		   66200	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.DispatchProxy.dll
+	  Nouveau fichier		   16536	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.dll
+	  Nouveau fichier		   16024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.Emit.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.Emit.ILGeneration.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.Emit.Lightweight.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.Extensions.dll
+	  Nouveau fichier		   1.0 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.Metadata.dll
+	  Nouveau fichier		   16024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.Primitives.dll
+	  Nouveau fichier		   33432	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Reflection.TypeExtensions.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Resources.Reader.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Resources.ResourceManager.dll
+	  Nouveau fichier		   45208	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Resources.Writer.dll
+	  Nouveau fichier		   22680	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.CompilerServices.Unsafe.dll
+	  Nouveau fichier		   20120	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.CompilerServices.VisualC.dll
+	  Nouveau fichier		   42624	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.dll
+	  Nouveau fichier		   18048	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Extensions.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Handles.dll
+	  Nouveau fichier		   51864	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.InteropServices.dll
+	  Nouveau fichier		   31896	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.InteropServices.RuntimeInformation.dll
+	  Nouveau fichier		   16536	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Intrinsics.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Loader.dll
+	  Nouveau fichier		  221848	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Numerics.dll
+	  Nouveau fichier		   17536	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Serialization.dll
+	  Nouveau fichier		  322200	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Serialization.Formatters.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Serialization.Json.dll
+	  Nouveau fichier		   28824	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Serialization.Primitives.dll
+	  Nouveau fichier		   16512	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Runtime.Serialization.Xml.dll
+	  Nouveau fichier		  215192	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.AccessControl.dll
+	  Nouveau fichier		   94360	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Claims.dll
+	  Nouveau fichier		  805016	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Cryptography.Algorithms.dll
+	  Nouveau fichier		  485528	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Cryptography.Cng.dll
+	  Nouveau fichier		  189592	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Cryptography.Csp.dll
+	  Nouveau fichier		   93848	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Cryptography.Encoding.dll
+	  Nouveau fichier		   31872	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Cryptography.OpenSsl.dll
+	  Nouveau fichier		  134808	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Cryptography.Primitives.dll
+	  Nouveau fichier		  486552	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Cryptography.X509Certificates.dll
+	  Nouveau fichier		   18560	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Principal.dll
+	  Nouveau fichier		  151704	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.Principal.Windows.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Security.SecureString.dll
+	  Nouveau fichier		   17536	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ServiceModel.Web.dll
+	  Nouveau fichier		   16512	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ServiceProcess.dll
+	  Nouveau fichier		  871056	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Text.Encoding.CodePages.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Text.Encoding.dll
+	  Nouveau fichier		   16024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Text.Encoding.Extensions.dll
+	  Nouveau fichier		  131224	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Text.Encodings.Web.dll
+	  Nouveau fichier		   1.4 m	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Text.Json.dll
+	  Nouveau fichier		  529560	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Text.RegularExpressions.dll
+	  Nouveau fichier		  125080	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Channels.dll
+	  Nouveau fichier		   80024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Overlapped.dll
+	  Nouveau fichier		  505496	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Tasks.Dataflow.dll
+	  Nouveau fichier		   17024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Tasks.dll
+	  Nouveau fichier		   16024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Tasks.Extensions.dll
+	  Nouveau fichier		  138904	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Tasks.Parallel.dll
+	  Nouveau fichier		   16024	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Thread.dll
+	  Nouveau fichier		   16016	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.ThreadPool.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Threading.Timer.dll
+	  Nouveau fichier		   17048	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Transactions.dll
+	  Nouveau fichier		  351384	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Transactions.Local.dll
+	  Nouveau fichier		   15488	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.ValueTuple.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Web.dll
+	  Nouveau fichier		   52880	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Web.HttpUtility.dll
+	  Nouveau fichier		   16536	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Windows.dll
+	  Nouveau fichier		   24728	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.dll
+	  Nouveau fichier		   16512	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.Linq.dll
+	  Nouveau fichier		   22144	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.ReaderWriter.dll
+	  Nouveau fichier		   16512	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.Serialization.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.XDocument.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.XmlDocument.dll
+	  Nouveau fichier		   18048	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.XmlSerializer.dll
+	  Nouveau fichier		   16000	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.XPath.dll
+	  Nouveau fichier		   18072	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\System.Xml.XPath.XDocument.dll
+	  Nouveau fichier		   22528	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\WasmDisassembler.dll
+	  Nouveau fichier		   17032	C:\Users\cedri\Downloads\FM26_BepInEx_Compare\WindowsBase.dll
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         1         1         1         0         0         0
+Fichiers :       224       224         0         0         0         0
+  Octets :   71.96 m   71.96 m         0         0         0         0
+   Heures:   0:00:38   0:00:03                       0:00:00   0:00:00
+
+
+   Débit :           19544134 Octets/sec.
+   Débit :             1118,324 Méga-octets/min.
+   Fin : jeudi 17 décembre 2026 01:36:04
+
+[2026-12-17 01:36:04]     âœ… Copie terminÃ©e - DurÃ©e: 4.3965395 s
+[2026-12-17 01:36:04]     Cible  : 224 Ã©lÃ©ments, 0.07 Go
+[2026-12-17 01:36:04]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:36:04]     SHA256 : 224 fichier(s) Ã  vÃ©rifier...
+[2026-12-17 01:36:04]     âœ… SHA256 TOUS OK (Ã©chantillon 50/224)
+[2026-12-17 01:36:04] >>> COPIE DOSSIER : FM26_Cam_Mod_Temp
+[2026-12-17 01:36:04]     Source : C:\Users\cedri\Downloads\FM26_Cam_Mod_Temp
+[2026-12-17 01:36:04]     Cible  : D:\\Jeux\FM26\FM26_Cam_Mod_Temp
+[2026-12-17 01:36:04]     Source : 1 Ã©lÃ©ments, 0.05 Go
+[2026-12-17 01:36:04]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:36:04
+   Source : C:\Users\cedri\Downloads\FM26_Cam_Mod_Temp\
+     Dest : D:\Jeux\FM26\FM26_Cam_Mod_Temp\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+	  Nouveau fichier		  52.8 m	C:\Users\cedri\Downloads\FM26_Cam_Mod_Temp\match-assets_assets_all.bundle
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         1         1         1         0         0         0
+Fichiers :         1         1         0         0         0         0
+  Octets :   52.87 m   52.87 m         0         0         0         0
+   Heures:   0:00:02   0:00:00                       0:00:00   0:00:00
+
+
+   Débit :           103236929 Octets/sec.
+   Débit :              5907,265 Méga-octets/min.
+   Fin : jeudi 17 décembre 2026 01:36:05
+
+[2026-12-17 01:36:05]     âœ… Copie terminÃ©e - DurÃ©e: 1.1380344 s
+[2026-12-17 01:36:05]     Cible  : 1 Ã©lÃ©ments, 0.05 Go
+[2026-12-17 01:36:05]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:36:05]     SHA256 : 1 fichier(s) Ã  vÃ©rifier...
+[2026-12-17 01:36:05]     âœ… SHA256 TOUS OK (Ã©chantillon 1/1)
+[2026-12-17 01:36:05] >>> COPIE DOSSIER : FM26_Commentary_Docs
+[2026-12-17 01:36:05]     Source : C:\Users\cedri\Downloads\FM26_Commentary_Docs
+[2026-12-17 01:36:05]     Cible  : D:\\Jeux\FM26\FM26_Commentary_Docs
+[2026-12-17 01:36:05]     Source : 2 Ã©lÃ©ments, 0 Go
+[2026-12-17 01:36:05]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:36:06
+   Source : C:\Users\cedri\Downloads\FM26_Commentary_Docs\
+     Dest : D:\Jeux\FM26\FM26_Commentary_Docs\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+	  Nouveau fichier		    1213	C:\Users\cedri\Downloads\FM26_Commentary_Docs\INSTALL.md
+	  Nouveau fichier		    1941	C:\Users\cedri\Downloads\FM26_Commentary_Docs\PUBLIC-0.75-FULL.md
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         1         1         1         0         0         0
+Fichiers :         2         2         0         0         0         0
+  Octets :     3.0 k     3.0 k         0         0         0         0
+   Heures:   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Débit :           1577000 Octets/sec.
+   Débit :              90,237 Méga-octets/min.
+   Fin : jeudi 17 décembre 2026 01:36:06
+
+[2026-12-17 01:36:06]     âœ… Copie terminÃ©e - DurÃ©e: 0.0465855 s
+[2026-12-17 01:36:06]     Cible  : 2 Ã©lÃ©ments, 0 Go
+[2026-12-17 01:36:06]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:36:06]     SHA256 : 2 fichier(s) Ã  vÃ©rifier...
+[2026-12-17 01:36:06]     âœ… SHA256 TOUS OK (Ã©chantillon 2/2)
+[2026-12-17 01:36:06] >>> COPIE DOSSIER : FM26_Commentary_Install
+[2026-12-17 01:36:06]     Source : C:\Users\cedri\Downloads\FM26_Commentary_Install
+[2026-12-17 01:36:06]     Cible  : D:\\Jeux\FM26\FM26_Commentary_Install
+[2026-12-17 01:36:06]     Source : 4 Ã©lÃ©ments, 0.19 Go
+[2026-12-17 01:36:06]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:36:06
+   Source : C:\Users\cedri\Downloads\FM26_Commentary_Install\
+     Dest : D:\Jeux\FM26\FM26_Commentary_Install\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+	  Nouveau fichier		 189.2 m	C:\Users\cedri\Downloads\FM26_Commentary_Install\audio.dat
+	  Nouveau fichier		  188928	C:\Users\cedri\Downloads\FM26_Commentary_Install\FM26AmbientCommentary.dll
+	  Nouveau fichier		   72192	C:\Users\cedri\Downloads\FM26_Commentary_Install\NLayer.dll
+	  Nouveau fichier		    3091	C:\Users\cedri\Downloads\FM26_Commentary_Install\no.fm26.ambientcommentary.cfg
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         1         1         1         0         0         0
+Fichiers :         4         4         0         0         0         0
+  Octets :  189.50 m  189.50 m         0         0         0         0
+   Heures:   0:00:04   0:00:01                       0:00:00   0:00:01
+
+
+   Débit :           193105869 Octets/sec.
+   Débit :             11049,606 Méga-octets/min.
+   Fin : jeudi 17 décembre 2026 01:36:08
+
+[2026-12-17 01:36:08]     âœ… Copie terminÃ©e - DurÃ©e: 2.0759782 s
+[2026-12-17 01:36:08]     Cible  : 4 Ã©lÃ©ments, 0.19 Go
+[2026-12-17 01:36:08]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:36:08]     SHA256 : 4 fichier(s) Ã  vÃ©rifier...
+[2026-12-17 01:36:08]     âœ… SHA256 TOUS OK (Ã©chantillon 4/4)
+[2026-12-17 01:36:08] >>> COPIE DOSSIER : fm26-essential-views
+[2026-12-17 01:36:08]     Source : C:\Users\cedri\Downloads\fm26-essential-views
+[2026-12-17 01:36:08]     Cible  : D:\\Jeux\FM26\fm26-essential-views
+[2026-12-17 01:36:08]     Source : 4 Ã©lÃ©ments, 0 Go
+[2026-12-17 01:36:08]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:36:08
+   Source : C:\Users\cedri\Downloads\fm26-essential-views\
+     Dest : D:\Jeux\FM26\fm26-essential-views\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+	  Nouveau fichier		    1039	C:\Users\cedri\Downloads\fm26-essential-views\FM Scout Scouting View.fmf
+	  Nouveau fichier		    1184	C:\Users\cedri\Downloads\fm26-essential-views\FM Scout Squad View.fmf
+	  Nouveau fichier		     956	C:\Users\cedri\Downloads\fm26-essential-views\FM Scout Staff Search.fmf
+	  Nouveau fichier		    1072	C:\Users\cedri\Downloads\fm26-essential-views\FM Scout Tactic View.fmf
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         1         1         1         0         0         0
+Fichiers :         4         4         0         0         0         0
+  Octets :     4.1 k     4.1 k         0         0         0         0
+   Heures:   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Débit :             327000 Octets/sec.
+   Débit :              18,711 Méga-octets/min.
+   Fin : jeudi 17 décembre 2026 01:36:08
+
+[2026-12-17 01:36:08]     âœ… Copie terminÃ©e - DurÃ©e: 0.1318944 s
+[2026-12-17 01:36:08]     Cible  : 4 Ã©lÃ©ments, 0 Go
+[2026-12-17 01:36:08]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:36:09]     SHA256 : 4 fichier(s) Ã  vÃ©rifier...
+[2026-12-17 01:36:09]     âœ… SHA256 TOUS OK (Ã©chantillon 4/4)
+[2026-12-17 01:36:09] >>> COPIE DOSSIER : TSO.v4.2.5 FM26 - WIN
+[2026-12-17 01:36:09]     Source : C:\Users\cedri\Downloads\TSO.v4.2.5 FM26 - WIN
+[2026-12-17 01:36:09]     Cible  : D:\\Jeux\FM26\TSO.v4.2.5_FM26_WIN
+[2026-12-17 01:36:09]     Source : 0 Ã©lÃ©ments, 0 Go
+[2026-12-17 01:36:09]     DÃ©marrage copie...
+
+-------------------------------------------------------------------------------
+   ROBOCOPY   ::   Copie de fichiers robuste pour Windows     
+-------------------------------------------------------------------------------
+
+  Démarrage : jeudi 17 décembre 2026 01:36:09
+   Source : C:\Users\cedri\Downloads\TSO.v4.2.5 FM26 - WIN\
+     Dest : D:\Jeux\FM26\TSO.v4.2.5_FM26_WIN\
+
+    Fichiers : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:DA /COPY:DAT /NP /MT:8 /R:2 /W:5 
+
+-------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------
+
+               Total     Copié    IgnoréDiscordance     ÉCHEC    Extras
+     Rép :         2         2         1         0         0         0
+Fichiers :         0         0         0         0         0         0
+  Octets :         0         0         0         0         0         0
+   Heures:   0:00:00   0:00:00                       0:00:00   0:00:00
+   Fin : jeudi 17 décembre 2026 01:36:09
+
+[2026-12-17 01:36:09]     âœ… Copie terminÃ©e - DurÃ©e: 0.1648076 s
+[2026-12-17 01:36:09]     Cible  : 0 Ã©lÃ©ments, 0 Go
+[2026-12-17 01:36:09]     âœ… VÃ‰RIFICATION TAILLE/COUNT : OK
+[2026-12-17 01:36:09] >>> COPIE FICHIER : FM26 Transfers & Data Update Final Pack
+[2026-12-17 01:36:09]     Source : C:\Users\cedri\Downloads\FM26 Transfers & Data Update Final Pack (TheNotoriousPr0 & FMTU).zip
+[2026-12-17 01:36:09]     Cible  : D:\\Jeux\FM26\FM26_Transfers_Final_Pack.zip
+[2026-12-17 01:36:09]     Source : 1 Ã©lÃ©ment, 0 Go
+[2026-12-17 01:36:09]     DÃ©marrage copie...
+[2026-12-17 01:36:09]     âœ… Copie terminÃ©e - DurÃ©e: 0.0671583 s
+[2026-12-17 01:36:10]     Cible  : 1 Ã©lÃ©ment, 0 Go
+[2026-12-17 01:36:10]     âœ… VÃ‰RIFICATION TAILLE : OK
+[2026-12-17 01:36:10]     SHA256 : vÃ©rification...
+[2026-12-17 01:36:10]     âœ… SHA256 OK : FM26 Transfers & Data Update Final Pack
+[2026-12-17 01:36:10] >>> COPIE FICHIER : FM26NEW.zip
+[2026-12-17 01:36:10]     Source : C:\Users\cedri\Downloads\FM26NEW.zip
+[2026-12-17 01:36:10]     Cible  : D:\\Jeux\FM26\FM26NEW.zip
+[2026-12-17 01:36:10]     Source : 1 Ã©lÃ©ment, 0.01 Go
+[2026-12-17 01:36:10]     DÃ©marrage copie...
+[2026-12-17 01:36:10]     âœ… Copie terminÃ©e - DurÃ©e: 0.1146982 s
+[2026-12-17 01:36:10]     Cible  : 1 Ã©lÃ©ment, 0.01 Go
+[2026-12-17 01:36:10]     âœ… VÃ‰RIFICATION TAILLE : OK
+[2026-12-17 01:36:10]     SHA256 : vÃ©rification...
+[2026-12-17 01:36:10]     âœ… SHA256 OK : FM26NEW.zip
+[2026-12-17 01:36:10] 
+[2026-12-17 01:36:10] === RÃ‰SUMÃ‰ PHASE B Ã‰TAPE 3 ===
+[2026-12-17 01:36:10] âœ… FM26_Commentary_Docs
+[2026-12-17 01:36:10] âœ… FM26NEW_Zip
+[2026-12-17 01:36:10] âœ… fm26-essential-views
+[2026-12-17 01:36:10] âœ… FM26_Cam_Mod_Temp
+[2026-12-17 01:36:10] âœ… FM26_Commentary_Install
+[2026-12-17 01:36:10] âœ… FM26_BepInEx_Compare
+[2026-12-17 01:36:11] âœ… FM26_Transfers_Zip
+[2026-12-17 01:36:11] âœ… 08_FM26
+[2026-12-17 01:36:11] âœ… HP_Downloads
+[2026-12-17 01:36:11] âœ… TSO_FM26
+[2026-12-17 01:36:11] SuccÃ¨s: 10 | Ã‰checs: 0 | Manquants: 0
+[2026-12-17 01:36:11] === PHASE B Ã‰TAPE 3 TERMINÃ‰E 12/17/2026 01:36:11 ===

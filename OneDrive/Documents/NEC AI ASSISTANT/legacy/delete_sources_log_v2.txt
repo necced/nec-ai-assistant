@@ -1,0 +1,68 @@
+[2026-12-17 02:58:53] === SUPPRESSION SOURCES VÉRIFIÉES v2 - DÉBUT 12/17/2026 02:58:53 ===
+[2026-12-17 02:58:53] >>> VÉRIFICATION FINALE : 02_Installateurs
+[2026-12-17 02:58:53]     Source : C:\Users\cedri\Downloads\02_Installateurs
+[2026-12-17 02:58:53]     Cible  : D:\Logiciels\Installateurs
+[2026-12-17 02:59:32]     ✅ SHA256 OK (échantillon 50/61)
+[2026-12-17 02:59:32]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 02:59:32]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\02_Installateurs (3862.88 MB)
+[2026-12-17 02:59:32] >>> VÉRIFICATION FINALE : 03_Documents
+[2026-12-17 02:59:32]     Source : C:\Users\cedri\Downloads\03_Documents
+[2026-12-17 02:59:32]     Cible  : D:\Documents\Divers
+[2026-12-17 02:59:36]     ✅ SHA256 OK (échantillon 50/171)
+[2026-12-17 02:59:36]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 02:59:36]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\03_Documents (344.39 MB)
+[2026-12-17 02:59:36] >>> VÉRIFICATION FINALE : 07_Fichiers-Techniques
+[2026-12-17 02:59:36]     Source : C:\Users\cedri\Downloads\07_Fichiers-Techniques
+[2026-12-17 02:59:36]     Cible  : D:\Archives\Techniques
+[2026-12-17 02:59:36]     ❌ COUNT MISMATCH - Source:22 vs Dest:23 - ANNULATION
+[2026-12-17 02:59:36] >>> VÉRIFICATION FINALE : 08_FM26
+[2026-12-17 02:59:36]     Source : C:\Users\cedri\Downloads\08_FM26
+[2026-12-17 02:59:36]     Cible  : D:\Jeux\FM26\08_FM26
+[2026-12-17 02:59:41]     ✅ SHA256 TOUS OK (13 fichiers)
+[2026-12-17 02:59:41]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 02:59:42]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\08_FM26 (295.27 MB)
+[2026-12-17 02:59:42] >>> VÉRIFICATION FINALE : 09_Backups
+[2026-12-17 02:59:42]     Source : C:\Users\cedri\Downloads\09_Backups
+[2026-12-17 02:59:42]     Cible  : D:\Archives\Backups
+[2026-12-17 02:59:49]     ✅ SHA256 OK (échantillon 50/3309)
+[2026-12-17 02:59:49]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 02:59:55]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\09_Backups (881.3 MB)
+[2026-12-17 02:59:55] >>> VÉRIFICATION FINALE : HP Downloads
+[2026-12-17 02:59:55]     Source : C:\Users\cedri\Downloads\HP Downloads
+[2026-12-17 02:59:55]     Cible  : D:\Logiciels\HP_Drivers
+[2026-12-17 03:00:50]     ✅ SHA256 TOUS OK (25 fichiers)
+[2026-12-17 03:00:50]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 03:00:50]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\HP Downloads (2872.99 MB)
+[2026-12-17 03:00:50] >>> VÉRIFICATION FINALE : FM26_BepInEx_Compare
+[2026-12-17 03:00:50]     Source : C:\Users\cedri\Downloads\FM26_BepInEx_Compare
+[2026-12-17 03:00:50]     Cible  : D:\Jeux\FM26\FM26_BepInEx_Compare
+[2026-12-17 03:00:55]     ✅ SHA256 OK (échantillon 50/224)
+[2026-12-17 03:00:55]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 03:00:55]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\FM26_BepInEx_Compare (71.96 MB)
+[2026-12-17 03:00:55] >>> VÉRIFICATION FINALE : FM26_Cam_Mod_Temp
+[2026-12-17 03:00:55]     Source : C:\Users\cedri\Downloads\FM26_Cam_Mod_Temp
+[2026-12-17 03:00:55]     Cible  : D:\Jeux\FM26\FM26_Cam_Mod_Temp
+[2026-12-17 03:00:56]     ✅ SHA256 TOUS OK (1 fichiers)
+[2026-12-17 03:00:56]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 03:00:56]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\FM26_Cam_Mod_Temp (52.87 MB)
+[2026-12-17 03:00:56] >>> VÉRIFICATION FINALE : FM26_Commentary_Docs
+[2026-12-17 03:00:56]     Source : C:\Users\cedri\Downloads\FM26_Commentary_Docs
+[2026-12-17 03:00:56]     Cible  : D:\Jeux\FM26\FM26_Commentary_Docs
+[2026-12-17 03:00:56]     ✅ SHA256 TOUS OK (2 fichiers)
+[2026-12-17 03:00:56]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 03:00:56]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\FM26_Commentary_Docs (0 MB)
+[2026-12-17 03:00:56] >>> VÉRIFICATION FINALE : FM26_Commentary_Install
+[2026-12-17 03:00:56]     Source : C:\Users\cedri\Downloads\FM26_Commentary_Install
+[2026-12-17 03:00:56]     Cible  : D:\Jeux\FM26\FM26_Commentary_Install
+[2026-12-17 03:01:00]     ✅ SHA256 TOUS OK (4 fichiers)
+[2026-12-17 03:01:00]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 03:01:00]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\FM26_Commentary_Install (189.5 MB)
+[2026-12-17 03:01:00] >>> VÉRIFICATION FINALE : fm26-essential-views
+[2026-12-17 03:01:00]     Source : C:\Users\cedri\Downloads\fm26-essential-views
+[2026-12-17 03:01:00]     Cible  : D:\Jeux\FM26\fm26-essential-views
+[2026-12-17 03:01:01]     ✅ SHA256 TOUS OK (4 fichiers)
+[2026-12-17 03:01:01]     🗑️  SUPPRESSION EN COURS...
+[2026-12-17 03:01:01]     ✅ SUPPRIMÉ : C:\Users\cedri\Downloads\fm26-essential-views (0 MB)
+[2026-12-17 03:01:01] >>> VÉRIFICATION FINALE : TSO.v4.2.5 FM26 - WIN
+[2026-12-17 03:01:01]     Source : C:\Users\cedri\Downloads\TSO.v4.2.5 FM26 - WIN
+[2026-12-17 03:01:01]     Cible  : D:\Jeux\FM26\TSO.v4.2.5_FM26_WIN

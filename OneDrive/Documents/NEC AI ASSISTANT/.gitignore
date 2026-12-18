@@ -1,0 +1,121 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+.ncew/logs/
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage.*
+
+# Type checking
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+*.lib
+*.exp
+
+# Installer artifacts
+*.msi
+*.exe
+*.nsis
+*.wixobj
+*.wixpdb
+
+# Windows specific
+*.pyc
+__pycache__/
+
+# NCEW state (optional - commit for collaboration)
+# .ncew/state.json
+
+# Routine state
+.claude/skills/claude-routine/.routine/
+.claude/skills/ncew/.routine/
+
+# Coverage reports
+coverage.xml
+coverage.json
+
+# Benchmark results
+benchmark-results.json
+
+# Security reports
+bandit-report.json
+safety-report.json
+
+# Documentation build
+site/
+docs/_build/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Legacy archive (keep for reference)
+# legacy/
+
+# Editor backup files
+*~
+*.bak
+*.orig
+
+# Language server
+*.pyi
+
+# Profiling
+*.prof
+*.pstats
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS generated files
+ehthumbs.db
+Desktop.ini
